@@ -1,0 +1,11 @@
+benchmark,workers,param,metric,value,unit
+stream,0,n=16000000,time_ms,40.3728,ms
+stream,0,n=16000000,bandwidth_gbps,9.51134,GB/s
+stream,1,n=16000000,time_ms,36.9388,ms
+stream,1,n=16000000,bandwidth_gbps,10.3956,GB/s
+stream,2,n=16000000,time_ms,40.4632,ms
+stream,2,n=16000000,bandwidth_gbps,9.4901,GB/s
+stream,4,n=16000000,time_ms,42.3359,ms
+stream,4,n=16000000,bandwidth_gbps,9.07031,GB/s
+stream,8,n=16000000,time_ms,44.0358,ms
+stream,8,n=16000000,bandwidth_gbps,8.72017,GB/s

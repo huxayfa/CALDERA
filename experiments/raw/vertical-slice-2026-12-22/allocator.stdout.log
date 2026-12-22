@@ -1,0 +1,12 @@
+allocator,0,allocator=system;block=64;pattern=bulk,alloc_free_ns_per_op,183.38,ns
+allocator,0,allocator=system;block=64;pattern=churn,alloc_free_ns_per_op,63.8432,ns
+allocator,0,allocator=pool;block=64;pattern=bulk,alloc_free_ns_per_op,20.7763,ns
+allocator,0,allocator=pool;block=64;pattern=churn,alloc_free_ns_per_op,7.95953,ns
+allocator,0,allocator=arena;block=64;pattern=bulk_reset,alloc_ns_per_op,21.4967,ns
+allocator,0,allocator=system;block=256;pattern=bulk,alloc_free_ns_per_op,356.049,ns
+allocator,0,allocator=system;block=256;pattern=churn,alloc_free_ns_per_op,58.0279,ns
+allocator,0,allocator=pool;block=256;pattern=bulk,alloc_free_ns_per_op,60.6458,ns
+allocator,0,allocator=pool;block=256;pattern=churn,alloc_free_ns_per_op,7.01298,ns
+allocator,0,allocator=arena;block=256;pattern=bulk_reset,alloc_ns_per_op,20.3451,ns
+allocator,4,allocator=system;threads=4;pattern=churn,ops_per_sec,1.65788e+08,ops/s
+allocator,4,allocator=per_worker_pool;threads=4;pattern=churn,ops_per_sec,1.02222e+08,ops/s

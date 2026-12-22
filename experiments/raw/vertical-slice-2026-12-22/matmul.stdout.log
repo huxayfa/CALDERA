@@ -1,0 +1,10 @@
+matmul,0,n=384,time_ms,28.4934,ms
+matmul,0,n=384,gflops,3.97447,GFLOP/s
+matmul,1,n=384,time_ms,29.6661,ms
+matmul,1,n=384,gflops,3.81736,GFLOP/s
+matmul,2,n=384,time_ms,14.6673,ms
+matmul,2,n=384,gflops,7.72102,GFLOP/s
+matmul,4,n=384,time_ms,9.36212,ms
+matmul,4,n=384,gflops,12.0962,GFLOP/s
+matmul,8,n=384,time_ms,8.33878,ms
+matmul,8,n=384,gflops,13.5807,GFLOP/s
