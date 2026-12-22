@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use CALDERA in research, please cite this repository."
+title: "CALDERA: a research HPC runtime for parallel workloads"
+type: software
+authors:
+  - name: "CALDERA contributors"
+repository-code: "https://github.com/huxayfa/CALDERA"
+url: "https://github.com/huxayfa/CALDERA"
+license: MIT
+version: 0.1.0
+date-released: 2026-12-22
+keywords:
+  - high-performance computing
+  - parallel runtime
+  - task scheduling
+  - task parallelism
+  - NUMA
+  - benchmarking
+  - profiling
+  - C++
+abstract: >
+  CALDERA is a research-oriented HPC runtime exploring the systems layer between
+  parallel applications and hardware: work partitioning, task scheduling, memory
+  allocation, topology awareness, synchronization, profiling and reproducible
+  measurement. It ships with a benchmark suite covering compute-bound,
+  memory-bound and scheduling workloads, and stores raw measurements alongside
+  the machine description for every experiment.
